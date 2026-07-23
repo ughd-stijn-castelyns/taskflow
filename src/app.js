@@ -16,3 +16,6 @@ export function main() {
 }
 
 main();
+
+// Quick-add: create a task from the board toolbar
+app.route('/board/:id/new', (params) => Board(params.id).openQuickAdd());
