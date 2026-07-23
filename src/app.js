@@ -16,3 +16,4 @@ export function main() {
 }
 
 main();
+// Safari fix: attach the click handler after DOMContentLoaded
