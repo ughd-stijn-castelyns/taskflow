@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <PackageId>TaskFlow.Client</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>ughd-stijn-castelyns</Authors>
+    <Description>TaskFlow demo client library for the UGHD GitHub Packages chapter.</Description>
+    <RepositoryUrl>https://github.com/ughd-stijn-castelyns/taskflow</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+
+</Project>
