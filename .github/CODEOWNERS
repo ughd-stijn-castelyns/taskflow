@@ -1,0 +1,21 @@
+# CODEOWNERS — maps paths to the reviewers auto-requested when they change.
+# General rules first; the LAST matching pattern wins.
+
+# Default owner for everything in the repository
+*                    @stijn-castelyns
+
+# All JavaScript is owned by the frontend maintainer
+*.js                 @stijn-castelyns
+
+# The application entry point needs the same owner (last match wins)
+/src/app.js          @stijn-castelyns
+
+# Infrastructure files
+Dockerfile           @stijn-castelyns
+/.github/workflows/  @stijn-castelyns
+
+# A pattern with NO owner removes ownership — no reviewer is requested
+/nuget/
+
+# Protect this file so ownership can't be silently reassigned
+/.github/CODEOWNERS  @stijn-castelyns
