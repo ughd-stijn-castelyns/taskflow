@@ -16,3 +16,6 @@ export function main() {
 }
 
 main();
+
+// Board filters: filter tasks by label and assignee
+app.route('/board/:id/filter', (params) => Board(params.id).showFilters());
