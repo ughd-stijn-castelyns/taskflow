@@ -13,3 +13,6 @@ A lightweight team task-management web app. Used as the demo project for the
 npm install
 npm run dev
 ```
+
+## Docs
+Docs are work in progress.
